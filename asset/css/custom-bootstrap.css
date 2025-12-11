@@ -1,65 +1,113 @@
-/* Warna Pastel Background */
-body {
-    background-color: #f7dfbd; /* pastel peach */
-}
-
-/* Navbar Pastel */
+/* ===================================
+   NAVBAR FIX AGAR BISA DI KLIK
+=================================== */
 .navbar {
-    background-color: #EEA9B8 !important; /* pastel pink */
+    background-color: #EEA9B8 !important;
     height: 70px;
     display: flex;
     align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 9999;   /* <--- penting */
 }
 
-/* Logo agar responsive */
+/* tombol toggle harus ada di atas */
+.navbar-toggler {
+    position: relative;
+    z-index: 10000;  /* <--- super penting */
+}
+
+/* pastikan tombol bisa diklik */
+.navbar,
+.navbar * {
+    pointer-events: auto !important;
+}
+
+/* Logo responsive */
 .navbar img {
-    width: 60px;
+    width: 90px;
     height: auto;
 }
 
-/* Di layar kecil perkecil logo */
 @media (max-width: 576px) {
     .navbar img {
         width: 50px;
     }
 }
 
-/* Brand dan link warna */
 .navbar-brand, 
 .nav-link {
     color: #333 !important;
     font-weight: 500;
 }
 
-/* Supaya navbar-brand sejajar dengan logo */
 .navbar-brand {
     margin-left: 8px;
     font-size: 1.4rem;
 }
 
 
-/* Batasi tinggi carousel */
-.carousel-item img {
-    max-height: 420px;   /* bisa kamu ganti 350–500px */
-    object-fit: cover;   /* agar gambar tetap rapi */
-    width: 100%;
-}
+/* ===================================
+   CAROUSEL FIX — supaya tidak menutupi navbar
+=================================== */
+
+/* rasio gambar */
 .carousel-item img {
     max-height: 420px;
     object-fit: cover;
+    width: 100%;
 }
 
 @media (max-width: 576px) {
     .carousel-item img {
-        max-height: 280px; /* lebih pendek di HP */
+        max-height: 280px;
     }
 }
-.carousel-inner {
-    height: 380px;  /* ubah sesuai kebutuhan */
+
+/* Pastikan carousel berada di bawah navbar */
+.carousel {
+    z-index: 1;
+    position: relative;
 }
 
-.carousel-item img {
-    height: 100%;
-    width: 100%;
-    object-fit: cover;
+
+/* ===================================
+   FLAVOR SECTION
+=================================== */
+body {
+    background-color: #f7dfbd;
+}
+
+.flavor-section {
+    background: #FFF4E6;
+}
+
+.week-badge {
+    background: #F4A9C9;
+    color: white;
+    font-size: 14px;
+    padding: 6px 14px;
+    border-radius: 12px;
+    display: inline-block;
+    font-weight: 600;
+}
+
+.flavor-title {
+    font-weight: 700;
+    font-size: 28px;
+    color: #333;
+}
+
+.flavor-img {
+    width: 130px;
+    height: 130px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+
+.flavor-name {
+    font-size: 14px;
+    font-weight: 500;
+    color: #444;
+    margin: 0;
 }
