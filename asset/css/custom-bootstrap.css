@@ -1,0 +1,65 @@
+/* Warna Pastel Background */
+body {
+    background-color: #f7dfbd; /* pastel peach */
+}
+
+/* Navbar Pastel */
+.navbar {
+    background-color: #EEA9B8 !important; /* pastel pink */
+    height: 70px;
+    display: flex;
+    align-items: center;
+}
+
+/* Logo agar responsive */
+.navbar img {
+    width: 60px;
+    height: auto;
+}
+
+/* Di layar kecil perkecil logo */
+@media (max-width: 576px) {
+    .navbar img {
+        width: 50px;
+    }
+}
+
+/* Brand dan link warna */
+.navbar-brand, 
+.nav-link {
+    color: #333 !important;
+    font-weight: 500;
+}
+
+/* Supaya navbar-brand sejajar dengan logo */
+.navbar-brand {
+    margin-left: 8px;
+    font-size: 1.4rem;
+}
+
+
+/* Batasi tinggi carousel */
+.carousel-item img {
+    max-height: 420px;   /* bisa kamu ganti 350–500px */
+    object-fit: cover;   /* agar gambar tetap rapi */
+    width: 100%;
+}
+.carousel-item img {
+    max-height: 420px;
+    object-fit: cover;
+}
+
+@media (max-width: 576px) {
+    .carousel-item img {
+        max-height: 280px; /* lebih pendek di HP */
+    }
+}
+.carousel-inner {
+    height: 380px;  /* ubah sesuai kebutuhan */
+}
+
+.carousel-item img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
