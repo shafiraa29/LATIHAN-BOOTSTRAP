@@ -1,0 +1,427 @@
+
+
+/* SMOOTH SCROLL */
+html {
+    scroll-behavior: smooth;
+}
+
+/* OFFSET BIAR TIDAK KETUTUP NAVBAR */
+#our-menu {
+    scroll-margin-top: 120px;
+}
+
+
+/* Navbar Pastel */
+.navbar {
+    background-color: #e09a8c !important;
+    max-height: 80px;
+    padding-top: 0;
+    padding-bottom: 0;
+}
+
+.navbar-brand,
+.nav-link {
+    color: #333 !important;
+    font-weight: 500;
+    transition: color 0.3s ease; /* animasi halus */
+}
+
+/* WARNA SAAT HOVER */
+.navbar .nav-link:hover,
+.navbar .nav-link:focus {
+    color: #fff !important; /* ganti sesuai selera */
+}
+
+.navbar-icons .nav-link {
+    font-size: 18px;
+    padding-left: 12px;
+    padding-right: 12px;
+}
+
+.navbar-icons .nav-link:hover {
+    color: #fff !important;
+}
+
+/* ACCOUNT & CART WRAPPER */
+.navbar-account {
+    margin-left: auto;              /* paksa ke pojok kanan */
+    display: flex;
+    align-items: center;
+    font-size: 11px;
+    font-weight: 500;
+}
+
+/* ITEM */
+.account-item {
+    display: flex;
+    flex-direction: column;         /* icon di atas, teks di bawah */
+    align-items: center;
+    justify-content: center;
+    color: #333;
+    text-decoration: none;
+    line-height: 1.2;
+    padding: 0 8px;
+}
+
+/* ICON */
+.account-item i {
+    font-size: 18px;
+    margin-bottom: 2px;
+}
+
+/* TEXT */
+.account-item span {
+    font-size: 10px;
+    letter-spacing: 0.5px;
+}
+
+/* HOVER */
+.account-item:hover {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+/* DIVIDER */
+.divider {
+    color: #333;
+    font-weight: bold;
+}
+
+
+/* Carousel Caption */
+.carousel-caption h5 {
+    background: rgba(255, 255, 255, 0.5);
+    display: inline-block;
+    padding: 5px 12px;
+    border-radius: 8px;
+}
+
+/* Indicator Pastel */
+.carousel-indicators li {
+    background-color: #D7BDE2; /* pastel purple */
+}
+
+/* Tombol prev/next pastel */
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    background-color: #F8C8DC; /* pastel pink */
+    border-radius: 50%;
+}
+
+
+/* ===================================
+   LABEL CRAUSEL SECTION
+=================================== */
+
+
+.carousel-item {
+  position: relative;
+}
+
+.carousel-caption-custom {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: white;
+  z-index: 10;
+}
+
+.carousel-caption-custom h1 {
+  font-size: 48px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  margin: 10px 0 20px;
+}
+
+.carousel-caption-custom .small-text {
+  font-size: 20px;
+  font-style: italic;
+}
+
+.btn-pink {
+  background-color: #e85b8f;
+  color: white;
+  padding: 10px 25px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.btn-pink:hover {
+  background-color: #d94a7c;
+  color: white;
+}
+
+
+
+
+/* ===================================
+   FLAVOR SECTION
+=================================== */
+body {
+    background-color: #f7dfbd;
+}
+
+.flavor-section {
+    background: #FFF4E6;
+}
+
+.week-badge {
+    background: #F4A9C9;
+    color: white;
+    font-size: 14px;
+    padding: 6px 14px;
+    border-radius: 12px;
+    display: inline-block;
+    font-weight: 600;
+}
+
+.flavor-title {
+    font-family: "Birthstone Bounce", cursive; 
+  font-size: 50px;
+  color: #e5735c;
+  font-weight: 600;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.flavor-img {
+    width: 130px;
+    height: 130px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+
+.flavor-name {
+    font-size: 14px;
+    font-weight: 500;
+    color: #444;
+    margin: 0;
+}
+
+
+
+/* ===============================
+   BUILD YOUR BOX SECTION
+================================ */
+
+.build-box-section {
+  background-color: #fff3e6;
+  padding: 50px 0;
+}
+
+/* BIKIN LAYOUT MEPET KIRI */
+.build-box-wrapper {
+  padding-left: 60px;
+  padding-right: 40px;
+}
+
+/* JUDUL */
+.build-title {
+  font-family: "Birthstone Bounce", cursive; 
+  font-size: 50px;
+  color: #e5735c;
+  font-weight: 600;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+/* ===============================
+   GAMBAR BESAR
+================================ */
+.build-image img {
+  width: 100%;
+  height: 460px;
+  object-fit: cover;
+  border-radius: 22px;
+}
+
+/* ===============================
+   ASIDE PRODUK
+================================ */
+.product-aside {
+  background-color: #fff3e6;
+  padding: 50px 26px;
+  border-radius: 22px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* GAMBAR PRODUK */
+#asideCarousel img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 16px;
+  margin-bottom: 10px;
+}
+
+/* BADGE */
+.badge-text {
+  font-size: 11px;
+  color: #e5735c;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  margin-top: 8px;
+}
+
+/* JUDUL PRODUK */
+.aside-title {
+  font-size: 17px;
+  font-weight: 500;
+  margin: 6px 0 4px;
+  color: #333;
+}
+
+/* HARGA */
+.aside-price {
+  font-size: 14px;
+  color: #e5735c;
+}
+
+/* BUTTON */
+.btn-outline-pink {
+  border: 1.5px solid #e5735c;
+  color: #e5735c;
+  border-radius: 30px;
+  padding: 12px;
+  font-weight: 500;
+}
+
+.btn-outline-pink:hover {
+  background-color: #e5735c;
+  color: #fff;
+}
+
+/* ===============================
+   RESPONSIVE
+================================ */
+@media (max-width: 768px) {
+  .build-box-wrapper {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .build-image img {
+    height: 280px;
+  }
+
+  #asideCarousel img {
+    height: 200px;
+  }
+
+  .build-title {
+    font-size: 32px;
+  }
+}
+
+
+/* ===============================
+  CHART
+================================ */
+    /* Style untuk List Vote agar persis gambar */
+    .vote-item {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 12px 15px;
+        border: 1px solid #dee2e6;
+        border-radius: 8px;
+        margin-bottom: 10px;
+    }
+    .vote-item span {
+        font-weight: bold;
+        color: #333;
+    }
+    .btn-login-vote {
+        background: #fff;
+        border: 1px solid #adb5bd;
+        color: #6c757d;
+        font-size: 0.85rem;
+        padding: 4px 12px;
+        border-radius: 5px;
+        text-decoration: none;
+    }
+
+/* ===============================
+FOOTER
+================================ */
+.footer {
+    background: repeating-linear-gradient(
+        90deg,
+        #f2f2e8,
+        #f2f2e8 30px,
+        #e6e6d8 30px,
+        #e6e6d8 60px
+    );
+    text-align: center;
+    padding: 0px 0 40px;
+}
+
+/* GARIS KAYU = PATOKAN LOGO */
+.footer-wood {
+    position: relative;
+    height: 16px;
+    background: linear-gradient(to bottom, #d6a76c, #b98247);
+}
+
+/* LOGO BENAR-BENAR CENTER */
+.footer-logo {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.footer-logo img {
+    height: 150px;
+}
+
+/* PANEL PUTIH */
+.footer-box {
+    background: #fff;
+    width: 340px;
+    margin: 0px auto 0;
+    padding: 50px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.15);
+}
+
+.footer-box h3 {
+    font-size: 14px;
+    color: #4f8b8b;
+}
+
+.footer-box p {
+    font-size: 12px;
+}
+
+/* FOOTER BOTTOM */
+.footer-bottom {
+    margin-top: 20px;
+    font-size: 11px;
+    color: #777;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+
+    .build-title {
+        font-size: 32px;
+    }
+
+    .build-image img {
+        height: 280px;
+    }
+
+    .footer-logo img {
+        height: 95px;
+    }
+
+    .footer-box {
+        width: 90%;
+    }
+}
