@@ -1,0 +1,132 @@
+
+
+/* Navbar Pastel */
+.navbar {
+    background-color: #e09a8c !important;
+    max-height: 80px;
+    padding-top: 0;
+    padding-bottom: 0;
+}
+
+.navbar-brand,
+.nav-link {
+    color: #333 !important;
+    font-weight: 500;
+    transition: color 0.3s ease; /* animasi halus */
+}
+
+/* WARNA SAAT HOVER */
+.navbar .nav-link:hover,
+.navbar .nav-link:focus {
+    color: #fff !important; /* ganti sesuai selera */
+}
+
+.navbar-icons .nav-link {
+    font-size: 18px;
+    padding-left: 12px;
+    padding-right: 12px;
+}
+
+.navbar-icons .nav-link:hover {
+    color: #fff !important;
+}
+
+/* ACCOUNT & CART WRAPPER */
+.navbar-account {
+    margin-left: auto;              /* paksa ke pojok kanan */
+    display: flex;
+    align-items: center;
+    font-size: 11px;
+    font-weight: 500;
+}
+
+/* ITEM */
+.account-item {
+    display: flex;
+    flex-direction: column;         /* icon di atas, teks di bawah */
+    align-items: center;
+    justify-content: center;
+    color: #333;
+    text-decoration: none;
+    line-height: 1.2;
+    padding: 0 8px;
+}
+
+/* ICON */
+.account-item i {
+    font-size: 18px;
+    margin-bottom: 2px;
+}
+
+/* TEXT */
+.account-item span {
+    font-size: 10px;
+    letter-spacing: 0.5px;
+}
+
+/* HOVER */
+.account-item:hover {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+/* DIVIDER */
+.divider {
+    color: #333;
+    font-weight: bold;
+}
+/* GENERAL */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* NAVBAR */
+.navbar-custom {
+  background: #e6a18f;
+}
+
+/* HERO */
+.hero {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 48px;
+  font-weight: bold;
+}
+
+/* CONTACT PAGE */
+.contact-bg {
+  background: linear-gradient(135deg, #e09a8c, #f7dfbd);
+  min-height: 100vh;
+}
+
+
+.contact-box {
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 20px 40px rgba(0,0,0,.2);
+}
+
+.contact-info {
+ background: linear-gradient(135deg, #e09a8c, #f7dfbd);
+  color: white;
+  padding: 40px;
+}
+
+.contact-form {
+  padding: 40px;
+}
+
+.btn-custom {
+ background: linear-gradient(135deg, #e09a8c, #f7dfbd);
+  color: white;
+  border: none;
+}
+
+.btn-custom:hover {
+  opacity: 0.9;
+}

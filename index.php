@@ -7,11 +7,18 @@
     <!-- Bootstrap 4.6 -->
     <link rel="stylesheet" href="asset/css/bootstrap.min.css">
     <link rel="stylesheet" href="asset/css/custom-bootstrap.css">
-    <link rel="stylesheet" href="https://fonts.google.com/specimen/Comic+Relief?categoryFilters=Feeling:%2FExpressive%2FCute">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link rel="stylesheet" href="https://fonts.google.com/specimen/Niconne?preview.text=Build%20your%20Box&categoryFilters=Feeling:%2FExpressive%2FFancy">
     <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
-<script src="asset/js/bootstrap.bundle.min.js"></script>
+    <script src="asset/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    </script>
 
 </head>
+
+
+
 
 <body>
 
@@ -26,18 +33,35 @@
         <div class="collapse navbar-collapse" id="navbarNav">
             <ul class="navbar-nav">
             <li class="nav-item active">
-                <a class="nav-link" href="#">Home <span class="sr-only">(current)</span></a>
+                <a class="nav-link" href="#flavour-menu">Our Menu <span class="sr-only">(current)</span></a>
             </li>
             <li class="nav-item">
-                <a class="nav-link" href="#">Features</a>
+                <a class="nav-link" href="#order-cookie">Order Now</a>
             </li>
             <li class="nav-item">
-                <a class="nav-link" href="#">Pricing</a>
+                <a class="nav-link" href="#book-event">Book on Event</a>
             </li>
             <li class="nav-item">
-                <a class="nav-link disabled">Disabled</a>
+                <a class="nav-link">Contact us</a>
             </li>
             </ul>
+   <!-- ACCOUNT & CART -->
+                <div class="navbar-account d-flex align-items-center">
+
+                    <a href="#" class="account-item text-center">
+                        <i class="fas fa-user"></i>
+                        <span>MY ACCOUNT</span>
+                    </a>
+
+                    <span class="mx-2 divider">|</span>
+
+                    <a href="#" class="account-item text-center">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span>CART</span>
+                    </a>
+
+                </div>
+            
         </div>
         </nav>
 </header>
@@ -49,13 +73,13 @@
     <div class="carousel-inner">
 
       <div class="carousel-item active">
-        <img src="asset/img/b1.jpg" class="d-block w-100" alt="...">
+        <img id ="book-event" src="asset/img/b1.jpg" class="d-block w-100" alt="...">
 
         <!-- CAPTION CUSTOM -->
         <div class="carousel-caption-custom">
           <p class="small-text">Delicious</p>
           <h1>SWEET. RICH. FAMOUS.</h1>
-          <a href="#" class="btn btn-pink">PLACE AN ORDER</a>
+          <a href="#" class="btn btn-pink">BOOK FOR EVENT</a>
         </div>
       </div>
 
@@ -64,7 +88,6 @@
         <div class="carousel-caption-custom">
           <p class="small-text">Freshly Baked</p>
           <h1>HOMEMADE COOKIES</h1>
-          <a href="#" class="btn btn-pink">ORDER NOW</a>
         </div>
       </div>
 
@@ -73,7 +96,6 @@
         <div class="carousel-caption-custom">
           <p class="small-text">Best Seller</p>
           <h1>LOVE IN EVERY BITE</h1>
-          <a href="#" class="btn btn-pink">SHOP NOW</a>
         </div>
       </div>
 
@@ -91,7 +113,7 @@
 
 <!--SELECTION-->
 <!-- FLAVOR SECTION -->
-<section class="flavor-section text-center py-5">
+<section id="flavour-menu" class="flavor-section text-center py-5">
     <div class="container">
 
         
@@ -142,12 +164,12 @@
 </section>
 
 
-
+<!--SELECTION-->
 <!-- BUILD YOUR BOX SECTION -->
-<section class="build-box-section">
+<section id="order-cookie" class="build-box-section">
   <div class="container-fluid build-box-wrapper">
 
-    <h2 class="build-title">Build your box</h2>
+    <h2 class="build-title" >Build your box</h2>
 
     <div class="row no-gutters align-items-stretch">
 
@@ -167,23 +189,23 @@
 
               <div class="carousel-item active">
                 <img src="asset/img/single.jpeg" alt="">
-                <p class="badge-text">GOURMET COOKIE</p>
-                <h5 class="aside-title">Dark Chocolate Peanut Butter Chip</h5>
-                <p class="aside-price">from $2.99</p>
+                <h5 class="aside-title">SINGLE</h5>
+                 <p class="badge-text">Perfect for your self</p>
+                <p class="aside-price">from Rp. 20.000</p>
               </div>
 
               <div class="carousel-item">
                 <img src="asset/img/half dozen.jpeg" alt="">
-                <p class="badge-text">GOURMET COOKIE</p>
-                <h5 class="aside-title">Classic Chocolate Chip</h5>
-                <p class="aside-price">from $2.49</p>
+                <h5 class="aside-title">HALF DOZEN</h5>
+                <p class="badge-text">Choose what you like</p>
+                <p class="aside-price">from Rp. 100.000</p>
               </div>
 
               <div class="carousel-item">
                 <img src="asset/img/full dozen.jpeg" alt="">
-                <p class="badge-text">GOURMET COOKIE</p>
-                <h5 class="aside-title">Classic Chocolate Chip</h5>
-                <p class="aside-price">from $2.49</p>
+                <h5 class="aside-title">FULL DOZEN</h5>
+                <p class="badge-text">Perfect for your party</p>
+                <p class="aside-price">from Rp. 220.000</p>
               </div>
 
             </div>
@@ -204,6 +226,98 @@
     </div>
   </div>
 </section>
+
+
+<!--SELECTION-->
+<!-- COOKIE POPULARITY -->
+<section class="about-chart py-5" style="background: #fff3e6;">
+    <div class="container">
+        <div class="row align-items-center">
+            
+            <div class="col-md-5 mb-5">
+                <h2 style="font-weight: bold; font-size: 2.5rem;">About <span style="color: #e09a8c;">nomnom</span></h2>
+                <p style="color: #555; margin-bottom: 25px;">
+                    nomnom adalah bakery cookies artisan dengan cita rasa premium dan bahan pilihan.
+                </p>
+                <ul class="list-unstyled" style="line-height: 2;">
+                    <li>🍪 Handmade Cookies</li>
+                    <li>🌿 Premium Ingredients</li>
+                    <li>🎁 Custom Cookie Box</li>
+                    <li>❤️ Loved by Thousands</li>
+                </ul>
+            </div>
+
+            <div class="col-md-7">
+                <div class="card shadow border-0" style="border-radius: 20px; padding: 40px; background: #fff;">
+                    <h5 class="text-center mb-4" style="font-weight: bold;">🍪 Cookie Flavor Popularity</h5>
+                    
+                    <div style="height: 300px; margin-bottom: 40px;">
+                        <canvas id="cookieChart"></canvas>
+                    </div>
+
+                    <h6 class="text-center mb-4" style="font-weight: bold; color: #444;">Most Popular Cookies</h6>
+                    
+                    <div id="voteContainer">
+                        </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+<script>
+    async function loadNomNomChart() {
+        try {
+            const response = await fetch('datase_chart.php');
+            const res = await response.json();
+
+            // Warna batang grafik sesuai gambar
+            const chartColors = ['#d6005d', '#0047ab', '#ff6b8d', '#a2ffaf'];
+
+            // 1. Inisialisasi Chart.js
+            const ctx = document.getElementById('cookieChart').getContext('2d');
+            new Chart(ctx, {
+                type: 'bar',
+                data: {
+                    labels: res.labels,
+                    datasets: [{
+                        data: res.totals,
+                        backgroundColor: chartColors,
+                        borderRadius: 0, // Batang kotak sesuai gambar
+                        barPercentage: 0.7
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: { legend: { display: false } },
+                    scales: {
+                        y: { beginAtZero: true, max: 100, ticks: { stepSize: 10 } },
+                        x: { grid: { display: false } }
+                    }
+                }
+            });
+
+            // 2. Render List Vote di bawah chart
+            const container = document.getElementById('voteContainer');
+            res.labels.forEach((label) => {
+                const div = document.createElement('div');
+                div.className = 'vote-item';
+                div.innerHTML = `
+                    <span>${label}</span>
+                    <a href="#" class="btn-login-vote">Login to Vote</a>
+                `;
+                container.appendChild(div);
+            });
+
+        } catch (e) {
+            console.error("Data gagal dimuat. Pastikan database 'nomnom' sudah siap.", e);
+        }
+    }
+
+    loadNomNomChart();
+</script>
+
 
 
 <!-- FOOTER -->
@@ -232,6 +346,8 @@
     </div>
 
 </footer>
+
+<?php echo "haloo coba php"; ?>
 
 
 </body>
