@@ -1,165 +1,100 @@
-
+/* --- Penyesuaian Body --- */
 body {
-    /* Gradasi dari warna navbar ke arah putih/warna sangat muda */
     background: linear-gradient(to bottom, #e09a8c 0%, #f4dcd6 30%, #fcfcfc 100%);
-    background-attachment: fixed; /* Agar gradasi tidak terpotong saat scroll */
+    background-attachment: fixed;
     min-height: 100vh;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-}
-
-/* Navbar Pastel */
-
-.navbar {
-    background-color: #e09a8c !important;
-    max-height: 80px;
-    padding-top: 0;
-    padding-bottom: 0;
-    
-    /* MODIFIKASI SHADOW DI SINI */
-    /* offset-x | offset-y | blur-radius | spread-radius | color */
-    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25); 
-    
-    /* Memastikan navbar berada di lapisan paling atas */
-    z-index: 1050; 
-    position: relative;
-}
-
-.navbar-brand,
-.nav-link {
-    color: #333 !important;
-    font-weight: 500;
-    transition: color 0.3s ease; /* animasi halus */
-}
-
-/* WARNA SAAT HOVER */
-.navbar .nav-link:hover,
-.navbar .nav-link:focus {
-    color: #fff !important; /* ganti sesuai selera */
-}
-
-.navbar-icons .nav-link {
-    font-size: 18px;
-    padding-left: 12px;
-    padding-right: 12px;
-}
-
-.navbar-icons .nav-link:hover {
-    color: #fff !important;
-}
-
-/* ACCOUNT & CART WRAPPER */
-.navbar-account {
-    margin-left: auto;              /* paksa ke pojok kanan */
-    display: flex;
-    align-items: center;
-    font-size: 11px;
-    font-weight: 500;
-}
-
-/* ITEM */
-.account-item {
-    display: flex;
-    flex-direction: column;         /* icon di atas, teks di bawah */
-    align-items: center;
-    justify-content: center;
     color: #333;
-    text-decoration: none;
-    line-height: 1.2;
-    padding: 0 8px;
 }
 
-/* ICON */
-.account-item i {
-    font-size: 18px;
-    margin-bottom: 2px;
+/* --- List Cookies Scrollable --- */
+.cookie-list {
+    max-height: 400px; /* Batasi tinggi agar tidak terlalu panjang ke bawah */
+    overflow-y: auto;  /* Munculkan scroll jika item banyak */
+    padding-right: 10px;
+    margin-top: 10px;
 }
 
-/* TEXT */
-.account-item span {
-    font-size: 10px;
-    letter-spacing: 0.5px;
+/* Custom Scrollbar untuk Chrome/Safari */
+.cookie-list::-webkit-scrollbar {
+    width: 6px;
+}
+.cookie-list::-webkit-scrollbar-track {
+    background: rgba(0,0,0,0.05);
+    border-radius: 10px;
+}
+.cookie-list::-webkit-scrollbar-thumb {
+    background: #e09a8c;
+    border-radius: 10px;
 }
 
-/* HOVER */
-.account-item:hover {
-    color: #ffffff;
-    text-decoration: none;
-}
-
-/* DIVIDER */
-.divider {
-    color: #333;
-    font-weight: bold;
-}
-
-body {
-    background-color: #fcfcfc;
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-}
-
-
-body {
-    background-color: #ffffff;
-    color: #333;
-    font-family: 'Segoe UI', Arial, sans-serif;
-}
-
-.breadcrumb a {
-    color: #e09a8c;
-    text-decoration: none;
-}
-
-.product-title {
-    font-size: 1.5rem;
-    font-weight: 700;
-}
-
-.current-price {
-    font-weight: 700;
-}
-
-.discount-badge {
-    background-color: #fce4ec;
-    color: #d81b60;
-    padding: 2px 8px;
-    border-radius: 4px;
-    font-size: 12px;
-    font-weight: bold;
-}
-
-/* Option Items */
+/* --- Styling Option Item & Counter --- */
 .option-item {
-    transition: background 0.2s;
-    cursor: pointer;
+    transition: all 0.2s ease;
+    border: 1px solid #eee !important;
 }
 
 .option-item:hover {
-    background-color: #f9f9f9;
+    border-color: #e09a8c !important;
+    background-color: #fffaf9 !important;
 }
 
-.fa-plus-circle {
-    color: #d6a49a;
+.counter {
+    user-select: none; /* Mencegah teks terpilih saat klik cepat */
 }
 
-/* Sidebar Cart */
-.cart-sidebar {
-    background: #fff;
+.counter i {
+    cursor: pointer;
+    font-size: 1.2rem;
+    transition: transform 0.1s active;
 }
 
-.quantity-control button {
-    background: none;
-    border: none;
-    font-weight: bold;
+.counter i:active {
+    transform: scale(0.9);
+}
+
+.fa-minus-circle {
     color: #ccc;
 }
 
-.btn-light[disabled] {
-    background-color: #f8f9fa;
-    border-color: #eee;
-    color: #ccc !important;
+.fa-minus-circle:hover {
+    color: #999;
 }
 
-/* Thumbnails */
-.thumb.active {
-    border-color: #e09a8c !important;
+.fa-plus-circle {
+    color: #e09a8c;
+}
+
+.fa-plus-circle:hover {
+    color: #c97d6f;
+}
+
+/* --- Sidebar Cart Enhancement --- */
+.cart-sidebar {
+    border: none !important;
+    border-radius: 15px !important;
+}
+
+.quantity-control {
+    background-color: #f8f9fa;
+}
+
+.quantity-control button {
+    border: none;
+    background: none;
+    color: #e09a8c;
+    font-weight: bold;
+}
+
+/* --- Label Harga & Badge --- */
+.current-price {
+    color: #333;
+    font-size: 1.8rem;
+    font-weight: 700;
+}
+
+.badge-success {
+    background-color: #d4edda;
+    color: #155724;
+    border: none !important;
 }

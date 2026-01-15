@@ -10,7 +10,7 @@ body {
 
 .navbar {
     background-color: #e09a8c !important;
-    max-height: 80px;
+    min-height: 80px;
     padding-top: 0;
     padding-bottom: 0;
     

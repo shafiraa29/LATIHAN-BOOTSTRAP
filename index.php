@@ -12,7 +12,6 @@
 
     <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
     
 </head>
 
@@ -40,7 +39,7 @@
                 <a class="nav-link" href="#book-event">Book on Event</a>
             </li>
             <li class="nav-item">
-                <a class="nav-link" href="pageContact">Contact us</a>
+                <a class="nav-link" href="contact.php">Contact us</a>
             </li>
             </ul>
    <!-- ACCOUNT & CART -->
@@ -190,6 +189,7 @@
                 <h5 class="aside-title">SINGLE</h5>
                  <p class="badge-text">Perfect for your self</p>
                 <p class="aside-price">from Rp. 20.000</p>
+                <a href="detail product.php" class="btn btn-outline-pink btn-block mt-4">Shop now</a>
               </div>
 
               <div class="carousel-item">
@@ -197,6 +197,7 @@
                 <h5 class="aside-title">HALF DOZEN</h5>
                 <p class="badge-text">Choose what you like</p>
                 <p class="aside-price">from Rp. 100.000</p>
+                <a href="detail product.php" class="btn btn-outline-pink btn-block mt-4">Shop now</a>
               </div>
 
               <div class="carousel-item">
@@ -204,6 +205,7 @@
                 <h5 class="aside-title">FULL DOZEN</h5>
                 <p class="badge-text">Perfect for your party</p>
                 <p class="aside-price">from Rp. 220.000</p>
+                <a href="detail product.php" class="btn btn-outline-pink btn-block mt-4">Shop now</a>
               </div>
 
             </div>
@@ -216,7 +218,6 @@
             </a>
           </div>
 
-          <a href="#" class="btn btn-outline-pink btn-block mt-4">Shop now</a>
 
         </aside>
       </div>
@@ -263,57 +264,52 @@
         </div>
     </div>
 </section>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js@2.9.4"></script>
 <script>
-    async function loadNomNomChart() {
-        try {
-            const response = await fetch('datase_chart.php');
-            const res = await response.json();
+async function loadNomNomChart() {
+    const response = await fetch('database_chart.php');
+    const res = await response.json();
 
-            // Warna batang grafik sesuai gambar
-            const chartColors = ['#d6005d', '#0047ab', '#ff6b8d', '#a2ffaf'];
+    // 🔥 PAKSA totals jadi NUMBER
+    const totalsNumber = res.totals.map(val => Number(val));
 
-            // 1. Inisialisasi Chart.js
-            const ctx = document.getElementById('cookieChart').getContext('2d');
-            new Chart(ctx, {
-                type: 'bar',
-                data: {
-                    labels: res.labels,
-                    datasets: [{
-                        data: res.totals,
-                        backgroundColor: chartColors,
-                        borderRadius: 0, // Batang kotak sesuai gambar
-                        barPercentage: 0.7
-                    }]
-                },
-                options: {
-                    responsive: true,
-                    maintainAspectRatio: false,
-                    plugins: { legend: { display: false } },
-                    scales: {
-                        y: { beginAtZero: true, max: 100, ticks: { stepSize: 10 } },
-                        x: { grid: { display: false } }
-                    }
-                }
-            });
+    const ctx = document.getElementById('cookieChart').getContext('2d');
 
-            // 2. Render List Vote di bawah chart
-            const container = document.getElementById('voteContainer');
-            res.labels.forEach((label) => {
-                const div = document.createElement('div');
-                div.className = 'vote-item';
-                div.innerHTML = `
-                    <span>${label}</span>
-                    <a href="#" class="btn-login-vote">Login to Vote</a>
-                `;
-                container.appendChild(div);
-            });
-
-        } catch (e) {
-            console.error("Data gagal dimuat. Pastikan database 'nomnom' sudah siap.", e);
+    new Chart(ctx, {
+        type: 'bar',
+        data: {
+            labels: res.labels,
+            datasets: [{
+                data: totalsNumber,
+                backgroundColor: [
+                    '#d6005d',
+                    '#0047ab',
+                    '#ff6b8d',
+                    '#a2ffaf',
+                    '#a0522d',
+                    '#6a5acd',
+                    '#ffb347'
+                ]
+            }]
+        },
+        options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            legend: { display: false },
+            scales: {
+                yAxes: [{
+                    ticks: { beginAtZero: true, max: 100 }
+                }],
+                xAxes: [{
+                    gridLines: { display: false }
+                }]
+            }
         }
-    }
+    });
+}
 
-    loadNomNomChart();
+loadNomNomChart();
 </script>
 
 
@@ -332,9 +328,9 @@
     <div class="footer-box">
         <h3>VENEZ NOUS RENDRE VISITE !</h3>
         <p>Fine Cookies Shop</p>
-        <p>14 rue Thomas More</p>
-        <p>75013 Paris</p>
-        <p>Tél : 01.02.03.04.05</p>
+        <p>Jl. Gambiran 230</p>
+        <p>75013 Yogyakarta</p>
+        <p>WhatsApp: +62812 1314 1500</p>
     </div>
 
     <!-- TEKS BAWAH -->
@@ -345,7 +341,6 @@
 
 </footer>
 
-<?php echo "haloo coba php"; ?>
 
 
 </body>

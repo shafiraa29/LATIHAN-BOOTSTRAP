@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
-<head id="pageContact">
+<head >
     <meta charset="UTF-8">
     <title>Latihan Bootstrap Custom</title>
 
@@ -22,7 +22,7 @@
 <!-- NAVBAR -->
 <header class="sticky-top"> <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
         <div class="container-fluid"> <img src="asset/img/logo.png" width="80" class="mr-2">
-            <a class="navbar-brand" href="#">nomnom</a>
+            <a class="navbar-brand" href="index.php">nomnom</a>
             
             <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav">
                 <span class="navbar-toggler-icon"></span>
@@ -30,16 +30,16 @@
 
             <div class="collapse navbar-collapse" id="navbarNav">
                 <ul class="navbar-nav mr-auto"> <li class="nav-item active">
-                        <a class="nav-link" href="#flavour-menu">Our Menu</a>
+                        <a class="nav-link" href="index.php">Our Menu</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="#order-cookie">Order Now</a>
+                        <a class="nav-link" href="index.php">Order Now</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="#book-event">Book on Event</a>
+                        <a class="nav-link" href="index.php">Book on Event</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="contact.html">Contact us</a>
+                        <a class="nav-link" href="contact.php">Contact us</a>
                     </li>
                 </ul>
 
@@ -103,60 +103,80 @@
                     <h2 class="mb-2">Contact Us</h2>
                     <p class="text-muted small mb-4">We value your inputs and have provided multiple channels of communication to fit your dynamic lifestyle.</p>
 
-                    <form>
-                        <div class="form-group row">
-                            <label class="col-sm-3 col-form-label font-weight-bold small">Your Name</label>
-                            <div class="col-sm-9">
-                                <input type="text" class="form-control" placeholder="Masukkan Nama Anda">
-                            </div>
-                        </div>
+                    <form action="process_contact.php" method="POST">
 
-                        <div class="form-group row">
-                            <label class="col-sm-3 col-form-label font-weight-bold small">Mobile Number</label>
-                            <div class="col-sm-9">
-                                <div class="input-group">
-                                    <div class="input-group-prepend">
-                                        <span class="input-group-text bg-light">+62</span>
-                                    </div>
-                                    <input type="text" class="form-control" placeholder="">
-                                </div>
-                            </div>
-                        </div>
+    <div class="form-group row">
+        <label class="col-sm-3 col-form-label font-weight-bold small">
+            Your Name
+        </label>
+        <div class="col-sm-9">
+            <input type="text" name="name" class="form-control"
+                   placeholder="Masukkan Nama Anda" required>
+        </div>
+    </div>
 
-                        <div class="form-group row">
-                            <label class="col-sm-3 col-form-label font-weight-bold small">Email (Optional)</label>
-                            <div class="col-sm-9">
-                                <input type="email" class="form-control" placeholder="Masukkan Email Anda">
-                            </div>
-                        </div>
+    <div class="form-group row">
+        <label class="col-sm-3 col-form-label font-weight-bold small">
+            Mobile Number
+        </label>
+        <div class="col-sm-9">
+            <div class="input-group">
+                <div class="input-group-prepend">
+                    <span class="input-group-text bg-light">+62</span>
+                </div>
+                <input type="text" name="mobile" class="form-control"
+                       placeholder="812xxxxxxx" required>
+            </div>
+        </div>
+    </div>
 
-                        <div class="form-group row">
-                            <label class="col-sm-3 col-form-label font-weight-bold small">Subject</label>
-                            <div class="col-sm-9">
-                                <input type="text" class="form-control" placeholder="Masukkan Subjek">
-                            </div>
-                        </div>
+    <div class="form-group row">
+        <label class="col-sm-3 col-form-label font-weight-bold small">
+            Email (Optional)
+        </label>
+        <div class="col-sm-9">
+            <input type="email" name="email" class="form-control"
+                   placeholder="Masukkan Email Anda">
+        </div>
+    </div>
 
-                        <div class="form-group row">
-                            <label class="col-sm-3 col-form-label font-weight-bold small">Message</label>
-                            <div class="col-sm-9">
-                                <textarea class="form-control" rows="5" placeholder="Masukkan Pesan"></textarea>
-                            </div>
-                        </div>
+    <div class="form-group row">
+        <label class="col-sm-3 col-form-label font-weight-bold small">
+            Subject
+        </label>
+        <div class="col-sm-9">
+            <input type="text" name="subject" class="form-control"
+                   placeholder="Masukkan Subjek">
+        </div>
+    </div>
 
-                        <div class="form-group row">
-                            <div class="col-sm-3"></div>
-                            <div class="col-sm-9">
-                                <button type="submit" class="btn btn-pink px-5">Send</button>
-                            </div>
-                        </div>
-                    </form>
+    <div class="form-group row">
+        <label class="col-sm-3 col-form-label font-weight-bold small">
+            Message
+        </label>
+        <div class="col-sm-9">
+            <textarea name="message" class="form-control"
+                      rows="5" placeholder="Masukkan Pesan"></textarea>
+        </div>
+    </div>
+
+    <div class="form-group row">
+        <div class="col-sm-3"></div>
+        <div class="col-sm-9">
+            <button type="submit" name="send"
+                    class="btn btn-pink px-5">
+                Send
+            </button>
+        </div>
+    </div>
+
+</form>
                 </div>
             </div>
 
         </div>
     </div>
 </section>
-
+<script src="https://unpkg.com/sweetalert/dist/sweetalert.min.js"></script>
 </body>
 </html>
